@@ -40,11 +40,11 @@ REGLAS = [
     (r"pricelabs|\bquo\b|breezeway|lodgify|smart506", "Software y tecnología"),
     (r"ferreter|materiales|colono|madera|coopemadereros|construc|electricista|plomer|pintur|fixsur|moncavel", "Mantenimiento y reparaciones"),
     (r"supermercado|maxi ?pal|pali|walmart|bm |\bbm\b|mas x menos|frutas|verdura|carnice|panader|abastecedor|mini ?super", "Alimentos y bebidas"),
-    (r"restaur|rest\.|soda|burrito|pizz|cafe|caf[eé]|bar |hornito|mariscos|fogata|sushi|taco", "Alimentos y bebidas"),
+    (r"restaur|rest\.|soda|pops|helad|burrito|pizz|cafe|caf[eé]|bar |hornito|mariscos|fogata|sushi|taco", "Alimentos y bebidas"),
     (r"ferreter|material|colono|madera|coopemadereros|construc|el[eé]ctric|plomer|pintur|sur quimica", "Mantenimiento y reparaciones"),
     (r"\bice\b|instituto costarricense de electricidad|kolbi|tel[eé]fono|\btel:|internet|wireless|cable|liberty|claro|movistar|coopeagri.*electric|cnfl|acueducto|\baya\b", "Servicios públicos e internet"),
     (r"gasolin|servicentro|combustible|estaci[oó]n de servicio|\bgs\b|delta|uno ", "Combustible y transporte"),
-    (r"jard[ií]n|piscina|vivero|botica|agro", "Jardinería y piscinas"),
+    (r"jard[ií]n|piscina|vivero|agro", "Jardinería y piscinas"),
     (r"lavander|limpieza|cleaner|clean", "Limpieza y lavandería"),
     (r"amenit|suministro|libreri|bazar|ekono|oficina", "Suministros y amenities"),
     (r"software|tecnolog|smart506|pricelabs|breezeway|lodgify|google|microsoft|apple|computo", "Software y tecnología"),
@@ -55,7 +55,7 @@ REGLAS = [
     (r"booking|airbnb|expedia|comisi", "Comisiones de plataformas"),
     (r"tour|actividad", "Costo de tours y actividades"),
     (r"ccss|caja costarricense", "Cargas sociales (CCSS/INS)"),
-    (r"contador|accounting|contab|abogad|legal|m[eé]dic|urgent|farmac|repuesto|taller", "Imprevistos y otros"),
+    (r"contador|accounting|contab|abogad|legal|m[eé]dic|urgent|farmac|botica|repuesto|taller", "Imprevistos y otros"),
 ]
 MEDIO_PAGO = {"01": "Efectivo", "02": "Tarjeta", "03": "Transferencia / SINPE", "04": "Transferencia / SINPE",
               "05": "Transferencia / SINPE", "06": "Transferencia / SINPE", "07": "Transferencia / SINPE"}
