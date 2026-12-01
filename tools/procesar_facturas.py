@@ -401,7 +401,7 @@ def excel(ledger, nuevas, fecha_hoy, salida):
 
 
 # ---------------------------------------------------------------- PDF
-def pdf(ledger, nuevas, fecha_hoy, salida, adjuntar_max_mb=15):
+def pdf(ledger, nuevas, fecha_hoy, salida, adjuntar_max_mb=8):
     st = getSampleStyleSheet()
     h1 = ParagraphStyle("h1", parent=st["Title"], textColor=colors.HexColor("#" + VERDE), fontSize=18)
     h2 = ParagraphStyle("h2", parent=st["Heading2"], textColor=colors.HexColor("#" + VERDE))
@@ -460,7 +460,7 @@ def pdf(ledger, nuevas, fecha_hoy, salida, adjuntar_max_mb=15):
         el += [PageBreak()] + tabla(filas, f"{n} – {len(filas)} facturas – ${sum(usd(f) or 0 for _, f in filas):,.2f}")
     doc.build(el)
 
-    # Anexar los PDF originales de las facturas nuevas (hasta el límite de tamaño)
+    # Anexar los PDF originales de las facturas nuevas (máx. 8 MB: el correo admite 10 MB por archivo)
     w = PdfWriter()
     w.append(str(salida) + ".tmp")
     usados, omitidos = 0, 0
