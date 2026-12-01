@@ -35,20 +35,19 @@ VERDE = "1F5C4A"
 
 # Palabras clave (proveedor + detalle) -> categoría de la hoja "Listas"
 REGLAS = [
-    (r"supermercado|walmart|maxi ?pali|mas x menos|pali|automercado|megasuper|ekono|perimercado|carniceria|panaderia|verduler|fruta|licor|spirits|distribuidora.*aliment|burrito|restaurante|soda|pizza|cafe", "Alimentos y bebidas"),
-    (r"ferreter|materiales|construc|madera|coopemadereros|deposito|epa|pinturas|electric|plomer|tornill|cemento|lagar", "Mantenimiento y reparaciones"),
-    (r"\bice\b|kolbi|instituto costarricense de electricidad|claro|liberty|telefon|internet|cable|wireless|agua|acueducto|asada|water|coopeagua|cnfl|electricidad|coopeguanacaste|coneléctricas|coopealfaroruiz", "Servicios públicos e internet"),
-    (r"instituto nacional de seguros|\bins\b|seguro|poliza|póliza|assa|mapfre|pan-american", "Seguros"),
+    (r"supermercado|walmart|maxi ?pali|mas x menos|\bpali\b|automercado|megasuper|ekono|perimercado|\bbm de uvita|pequeno mundo|carniceria|panaderia|verduler|fruta|licor|spirits|wine|vino|cerveza|\bpops\b|aliment|burrito|restaurante|\bsoda\b|pizza|\bcafe\b|cocina|zaika", "Alimentos y bebidas"),
+    (r"\bice\b|kolbi|factura digital|instituto costarricense de electricidad|\bclaro\b|liberty|telefon|internet|wireless|direccion de agua|acueducto|\basada\b|water|electricidad|coopeguanacaste", "Servicios públicos e internet"),
+    (r"ferreter|materiales|construc|madera|coopemadereros|colono|fixsur|\bepa\b|pintura|electrica|plomer|tornill|cemento|acarreo|agregado|bambu|puertas|ventana|loseta|silicon|cerradura|llave chorro|armadura|industrial|lona|tecno soluciones|mano de obra|quimica|primer|diluyente|mantenimiento y reparacion", "Mantenimiento y reparaciones"),
+    (r"instituto nacional de seguros|\bins\b|seguro|poliza|mapfre", "Seguros"),
     (r"ccss|caja costarricense", "Cargas sociales (CCSS/INS)"),
-    (r"accounting|contab|abogad|notari|legal|consult|asesor", "Imprevistos y otros"),
-    (r"software|tecnolog|sistemas|computo|cómputo|google|microsoft|lodgify|quo|openphone|zoom|adobe|apple", "Software y tecnología"),
-    (r"combustible|gasolin|servicentro|estacion de servicio|delta|uno|puma|total energies|taller|llanta|repuesto", "Combustible y transporte"),
-    (r"lavander|limpieza|clean|quimic|químic|detergent", "Limpieza y lavandería"),
-    (r"piscina|pool|vivero|jardin|jardín|cloro|agro|caña", "Jardinería y piscinas"),
-    (r"mueble|colchon|colchón|tapic|muebleria", "Muebleria"),
-    (r"publicidad|marketing|facebook|meta platforms|booking|airbnb|expedia", "Marketing y publicidad"),
-    (r"municipalidad|patente|hacienda|impuesto", "Impuestos y patentes"),
-    (r"amenit|hotel supply|blancos|toalla|sabana|sábana", "Suministros y amenities"),
+    (r"contador|iva|declaraci|municipalidad|patente|hacienda|impuesto|meic", "Impuestos y patentes"),
+    (r"software|sistemas de tiempo|pricelabs|\bquo\b|openphone|google|microsoft|lodgify|zoom|adobe", "Software y tecnología"),
+    (r"combustible|gasolin|servicentro|estacion de servicio|mecanic|motor|moto |clutch|llanta|repuesto|faja automotriz|transporte", "Combustible y transporte"),
+    (r"lavander|limpieza|clean|desengrasante|detergent|papel higienico", "Limpieza y lavandería"),
+    (r"piscina|pool|clarificador|vivero|jardin|cloro|agro|canero|insecticida|aceite cadena", "Jardinería y piscinas"),
+    (r"mueble|colchon|tapic", "Muebleria"),
+    (r"publicidad|marketing|facebook|meta platforms", "Marketing y publicidad"),
+    (r"amenit|blancos|toalla|sabana|cilindros|gas lp|libreria|bazar", "Suministros y amenities"),
 ]
 
 
@@ -150,7 +149,7 @@ def leer_pdf(path, meta):
     montos = [m for m in montos if m]
     f = FECHA_RE.search(txt)
     fecha = f"{f.group(3)}-{int(f.group(2)):02d}-{int(f.group(1)):02d}" if f else (meta.get("date") or "")[:10]
-    usd = bool(re.search(r"\bUSD\b|US\$|d[oó]lares", txt, re.I))
+    usd = bool(re.search(r"\bUSD\b|US\$|d[oó]lares|\$\s?\d", txt, re.I)) and not re.search(r"₡|\bCRC\b|colones", txt, re.I)
     clave = re.search(r"\b(506\d{47})\b", txt)
     return {
         "tipo": "PDF (sin XML)",
@@ -169,15 +168,53 @@ def leer_pdf(path, meta):
 
 def proveedor_desde_meta(meta):
     of = meta.get("original_from") or ""
-    m = re.search(r"(?:De|From):\s*\"?([^<\"\n]+)", of)
-    if m and m.group(1).strip():
-        return m.group(1).strip()
+    nombres = [n.strip() for n in re.findall(r"(?:De|From):\s*\"?([^<\"\n|]+)", of) if n.strip()]
+    nombres = [n for n in nombres if "seguin" not in n.lower() and "canavida" not in n.lower()]
+    if nombres:
+        return nombres[-1]
     return (meta.get("subject") or "").replace("RV: ", "")[:60]
 
 
 def slug(s, n=40):
     s = re.sub(r"[^A-Za-z0-9]+", "_", norm(s)).strip("_")
     return s[:n] or "proveedor"
+
+
+ES_FACTURA = re.compile(r"factura|invoice|comprobante|recibo|receipt|tiquete|total", re.I)
+
+
+def grupos_de_hilo(d, meta):
+    """Un correo puede traer varias facturas: empareja cada XML con su(s) PDF por la clave."""
+    pdfs = sorted(p for p in d.iterdir() if p.suffix.lower() == ".pdf")
+    xmls = [(x, leer_xml(x)) for x in sorted(d.iterdir()) if x.suffix.lower() == ".xml"]
+    xmls = [(x, dx) for x, dx in xmls if dx]
+    vistos, grupos, usados = set(), [], set()
+    for x, dx in xmls:
+        if dx.get("clave") in vistos:
+            continue
+        vistos.add(dx.get("clave"))
+        ids = [i for i in (dx.get("clave"), dx.get("consecutivo"), x.stem.split("_")[0]) if i]
+        mios = [p for p in pdfs if any(i in p.name for i in ids)]
+        usados.update(mios)
+        grupos.append([dx, mios])
+    sobrantes = [p for p in pdfs if p not in usados]
+    if len(grupos) == 1 and not grupos[0][1]:
+        grupos[0][1] = sobrantes  # una sola factura: todos los PDF son suyos
+        sobrantes = []
+    for p in sobrantes:  # PDF sin XML: leer el texto del PDF
+        dp = leer_pdf(p, meta)
+        try:
+            txt = " ".join((pg.extract_text() or "") for pg in PdfReader(str(p)).pages[:2])
+        except Exception:
+            txt = ""
+        if dp.get("total") is None and not ES_FACTURA.search(txt + " " + p.name):
+            continue  # p.ej. catálogos u hojas de check-in
+        if dp.get("total") is not None and any(g[0].get("total") == dp["total"] for g in grupos):
+            continue  # mismo monto en el mismo correo (factura + recibo)
+        if dp.get("total") is None:
+            dp["revisar"] = "Sin monto legible, verificar"
+        grupos.append([dp, [p]])
+    return [g for g in grupos if g[1]]  # solo facturas que vienen en PDF
 
 
 def procesar(staging, ledger):
@@ -187,40 +224,34 @@ def procesar(staging, ledger):
         meta_p = d / "meta.json"
         meta = json.loads(meta_p.read_text()) if meta_p.exists() else {"thread_id": d.name}
         tid = meta.get("thread_id") or d.name
-        pdfs = sorted(p for p in d.iterdir() if p.suffix.lower() == ".pdf")
-        xmls = sorted(p for p in d.iterdir() if p.suffix.lower() == ".xml")
-        if not pdfs:
-            continue  # solo facturas que vienen en PDF
-        datos = None
-        for x in xmls:
-            datos = leer_xml(x)
-            if datos:
-                break
-        if not datos:
-            datos = leer_pdf(pdfs[0], meta)
-        receptor = norm(datos.get("receptor") or "")
-        if receptor and "canavida" in norm(datos.get("razon_social") or "") and "canavida" not in receptor:
-            continue  # factura emitida por Canavida (ingreso), no es gasto
-        clave_id = datos.get("clave") or f"hilo-{tid}"
-        if clave_id in claves or clave_id in ledger:
-            continue
-        claves.add(clave_id)
-        datos.update(thread_id=tid, asunto=meta.get("subject"), recibido=(meta.get("date") or "")[:10])
-        if not datos.get("fecha"):
-            datos["fecha"] = datos["recibido"]
-        datos["categoria"] = categoria(datos.get("proveedor") or "", datos.get("descripcion") or "")
-        mes = datos["fecha"][:7]
-        destino = ROOT / "facturas" / mes
-        destino.mkdir(parents=True, exist_ok=True)
-        base = f"{datos['fecha']}_{slug(datos.get('proveedor') or 'proveedor')}_{(datos.get('consecutivo') or tid)[-10:]}"
-        archivos = []
-        for i, p in enumerate(pdfs):
-            nombre = base + (f"_{i + 1}" if i else "") + ".pdf"
-            shutil.copy2(p, destino / nombre)
-            archivos.append(f"facturas/{mes}/{nombre}")
-        datos["pdf"] = archivos
-        ledger[clave_id] = datos
-        nuevas.append(clave_id)
+        if re.search(r"pre-?factura|proforma|cotizaci", norm(meta.get("subject") or "")):
+            continue  # proformas: no son facturas
+        for n, (datos, pdfs) in enumerate(grupos_de_hilo(d, meta)):
+            receptor = norm(datos.get("receptor") or "")
+            if "canavida" in norm(datos.get("razon_social") or "") and "canavida" not in receptor:
+                continue  # factura emitida por Canavida (ingreso), no es gasto
+            if receptor and "canavida" not in receptor:
+                datos["revisar"] = f"Receptor: {datos.get('receptor')}"
+            clave_id = datos.get("clave") or f"hilo-{tid}-{n}"
+            if clave_id in claves or clave_id in ledger:
+                continue
+            claves.add(clave_id)
+            datos.update(thread_id=tid, asunto=meta.get("subject"), recibido=(meta.get("date") or "")[:10])
+            if not datos.get("fecha"):
+                datos["fecha"] = datos["recibido"]
+            datos["categoria"] = categoria(datos.get("proveedor") or "", datos.get("descripcion") or "")
+            mes = datos["fecha"][:7]
+            destino = ROOT / "facturas" / mes
+            destino.mkdir(parents=True, exist_ok=True)
+            base = f"{datos['fecha']}_{slug(datos.get('proveedor') or 'proveedor')}_{(datos.get('consecutivo') or clave_id)[-10:]}"
+            archivos = []
+            for i, p in enumerate(pdfs):
+                nombre = base + (f"_{i + 1}" if i else "") + ".pdf"
+                shutil.copy2(p, destino / nombre)
+                archivos.append(f"facturas/{mes}/{nombre}")
+            datos["pdf"] = archivos
+            ledger[clave_id] = datos
+            nuevas.append(clave_id)
     return nuevas
 
 
@@ -379,7 +410,7 @@ def pdf(ledger, nuevas, fecha_hoy, salida, adjuntar_max_mb=15):
                             leftMargin=1.2 * cm, rightMargin=1.2 * cm, topMargin=1.2 * cm, bottomMargin=1.2 * cm)
     el = [Paragraph("Canavida – Reporte diario de facturas", h1),
           Paragraph(f"Actualizado el {fecha_hoy.strftime('%d/%m/%Y')} · {len(nuevas)} facturas nuevas · "
-                    f"{len(ledger)} acumuladas · montos en USD (₡{TC_DEFECTO:.0f} por $ si la factura no indica tipo de cambio)", st["BodyText"]),
+                    f"{len(ledger)} acumuladas · montos en USD (CRC {TC_DEFECTO:.0f} por USD si la factura no indica tipo de cambio)", st["BodyText"]),
           Spacer(1, 10)]
     por_mes = defaultdict(list)
     for k, f in ledger.items():
