@@ -35,14 +35,15 @@ VERDE = "1F5C4A"
 
 # Palabras clave (proveedor + detalle) -> categoría de la hoja "Listas"
 REGLAS = [
+    (r"booking\.com|airbnb|expedia|comision", "Comisiones de plataformas"),
     (r"supermercado|walmart|maxi ?pali|mas x menos|\bpali\b|automercado|megasuper|ekono|perimercado|\bbm de uvita|pequeno mundo|carniceria|panaderia|verduler|fruta|licor|spirits|wine|vino|cerveza|\bpops\b|aliment|burrito|restaurante|\bsoda\b|pizza|\bcafe\b|cocina|zaika", "Alimentos y bebidas"),
     (r"\bice\b|kolbi|factura digital|instituto costarricense de electricidad|\bclaro\b|liberty|telefon|internet|wireless|direccion de agua|acueducto|\basada\b|water|electricidad|coopeguanacaste", "Servicios públicos e internet"),
     (r"ferreter|materiales|construc|madera|coopemadereros|colono|fixsur|\bepa\b|pintura|electrica|plomer|tornill|cemento|acarreo|agregado|bambu|puertas|ventana|loseta|silicon|cerradura|llave chorro|armadura|industrial|lona|tecno soluciones|mano de obra|quimica|primer|diluyente|mantenimiento y reparacion", "Mantenimiento y reparaciones"),
     (r"instituto nacional de seguros|\bins\b|seguro|poliza|mapfre", "Seguros"),
     (r"ccss|caja costarricense", "Cargas sociales (CCSS/INS)"),
     (r"contador|iva|declaraci|municipalidad|patente|hacienda|impuesto|meic", "Impuestos y patentes"),
-    (r"software|sistemas de tiempo|pricelabs|\bquo\b|openphone|google|microsoft|lodgify|zoom|adobe", "Software y tecnología"),
-    (r"combustible|gasolin|servicentro|estacion de servicio|mecanic|motor|moto |clutch|llanta|repuesto|faja automotriz|transporte", "Combustible y transporte"),
+    (r"software|anthropic|sistemas de tiempo|pricelabs|\bquo\b|openphone|google|microsoft|lodgify|zoom|adobe", "Software y tecnología"),
+    (r"combustible|gasolin|diesel|servicentro|estacion de servicio|mecanic|motor|moto |clutch|llanta|repuesto|faja automotriz|transporte", "Combustible y transporte"),
     (r"lavander|limpieza|clean|desengrasante|detergent|papel higienico", "Limpieza y lavandería"),
     (r"piscina|pool|clarificador|vivero|jardin|cloro|agro|canero|insecticida|aceite cadena", "Jardinería y piscinas"),
     (r"mueble|colchon|tapic", "Muebleria"),

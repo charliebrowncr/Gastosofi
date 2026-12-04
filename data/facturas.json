@@ -87,6 +87,28 @@
   "tipo_cambio": 1.0,
   "total": 157772.9
  },
+ "50601122600310128992901701713010000003016143157163": {
+  "asunto": "RV: Documento Electrónico 01701713010000003016-CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "categoria": "Alimentos y bebidas",
+  "cedula_emisor": "3101289929",
+  "clave": "50601122600310128992901701713010000003016143157163",
+  "consecutivo": "01701713010000003016",
+  "descripcion": "Quitamanchas polvo 500g (+5 líneas)",
+  "fecha": "2026-12-01",
+  "medio_pago": "Tarjeta",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-01_pequeno_mundo_0000003016.pdf"
+  ],
+  "proveedor": "Pequeno Mundo",
+  "razon_social": "ALPEMUSA S.A.",
+  "receptor": "CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "recibido": "2026-12-02",
+  "thread_id": "1a2343dd71278db9",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 176600.0
+ },
  "50601122600310153367000200002010000314824100000000": {
   "asunto": "RV: Comprobante Electr?nico",
   "categoria": "Mantenimiento y reparaciones",
@@ -329,6 +351,72 @@
   "tipo_cambio": 1.0,
   "total": 27170.0
  },
+ "50602122600310147633904400001010000305161199999999": {
+  "asunto": "RV: 04400001010000305161",
+  "categoria": "Mantenimiento y reparaciones",
+  "cedula_emisor": "3101476339",
+  "clave": "50602122600310147633904400001010000305161199999999",
+  "consecutivo": "04400001010000305161",
+  "descripcion": "SILICON BAÑ/COCIN TRANS SI26T36 280ML PENSYL. (+1 líneas)",
+  "fecha": "2026-12-02",
+  "medio_pago": "Tarjeta",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-02_el_colono_la_jungla_s_a_la_jungla_0000305161.pdf"
+  ],
+  "proveedor": "EL COLONO LA JUNGLA S.A (LA JUNGLA)",
+  "razon_social": "EL COLONO LA JUNGLA S.A",
+  "receptor": "CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "recibido": "2026-12-02",
+  "thread_id": "1a23786a9a3cd138",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 73439.88
+ },
+ "50602122600310169828000100001010000126239127865041": {
+  "asunto": "RV: Materiales La Costa - Comprobantes de Factura Electrónica: 00100001010000126239",
+  "categoria": "Mantenimiento y reparaciones",
+  "cedula_emisor": "3101698280",
+  "clave": "50602122600310169828000100001010000126239127865041",
+  "consecutivo": "00100001010000126239",
+  "descripcion": "MADERA 1X12X 4VRS S/CEPILLO FORMALETA (+2 líneas)",
+  "fecha": "2026-12-02",
+  "medio_pago": "Tarjeta",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-02_materiales_la_costa_0000126239.pdf"
+  ],
+  "proveedor": "MATERIALES LA COSTA",
+  "razon_social": "MATERIALES LA COSTA, S.A.",
+  "receptor": "CANAVIDA SRL",
+  "recibido": "2026-12-02",
+  "thread_id": "1a238baeddc0563b",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 705533.015
+ },
+ "50602122600310176064500100002010000003503189713557": {
+  "asunto": "RV: Documento Electrónico 50602122600310176064500100002010000003503189713557",
+  "categoria": "Imprevistos y otros",
+  "cedula_emisor": "3101760645",
+  "clave": "50602122600310176064500100002010000003503189713557",
+  "consecutivo": "00100002010000003503",
+  "descripcion": "TIKI SKELETON (+9 líneas)",
+  "fecha": "2026-12-02",
+  "medio_pago": "Tarjeta",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-02_vive_uvita_sociedad_anonima_0000003503.pdf"
+  ],
+  "proveedor": "VIVE UVITA SOCIEDAD ANONIMA",
+  "razon_social": "VIVE UVITA SOCIEDAD ANONIMA",
+  "receptor": "Canavida SRL",
+  "recibido": "2026-12-03",
+  "thread_id": "1a2398d3f97b6773",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 81500.0
+ },
  "50603112600010929025900100001010000001123135262283": {
   "asunto": "RV: Factura No.1123 - CANAVIDA SRL",
   "categoria": "Imprevistos y otros",
@@ -418,6 +506,138 @@
   "tipo_cambio": 1.0,
   "total": 69998.98
  },
+ "50603122600011069028900100001010000021073147325028": {
+  "asunto": "RV: Factura Electrónica N° 00100001010000021073 a nombre de CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "categoria": "Suministros y amenities",
+  "cedula_emisor": "110690289",
+  "clave": "50603122600011069028900100001010000021073147325028",
+  "consecutivo": "00100001010000021073",
+  "descripcion": "HILO DORTAK DE 400 YARDAS (+1 líneas)",
+  "fecha": "2026-12-03",
+  "medio_pago": "Efectivo",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-03_bazar_y_libreria_rivera_0000021073.pdf"
+  ],
+  "proveedor": "BAZAR Y LIBRERIA RIVERA",
+  "razon_social": "LAURA MARIA RIVERA FALLAS",
+  "receptor": "CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "recibido": "2026-12-03",
+  "thread_id": "1a23c4fcebcedd7f",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 6899.99995
+ },
+ "50603122600310102243500400070012000030077199999999": {
+  "asunto": "RV: FACTURA ELECTRÓNICA:50603122600310102243500400070012000030077199999999",
+  "categoria": "Mantenimiento y reparaciones",
+  "cedula_emisor": "3101022435",
+  "clave": "50603122600310102243500400070012000030077199999999",
+  "consecutivo": "00400070012000030077",
+  "descripcion": "PEGAFORTE ADHESIVO POLIURETANO D4",
+  "fecha": "2026-12-03",
+  "medio_pago": null,
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-03_sur_quimica_s_a_2000030077.pdf"
+  ],
+  "proveedor": "SUR QUIMICA, S.A.",
+  "razon_social": "SUR QUIMICA, S.A.",
+  "receptor": "Canavida Sociedad De Responsabilidad Limitada",
+  "recibido": "2026-12-03",
+  "thread_id": "1a23e091a6b272bf",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 64239.96
+ },
+ "50603122600310147633904400002010000149433199999999": {
+  "asunto": "RV: 04400002010000149433",
+  "categoria": "Mantenimiento y reparaciones",
+  "cedula_emisor": "3101476339",
+  "clave": "50603122600310147633904400002010000149433199999999",
+  "consecutivo": "04400002010000149433",
+  "descripcion": "TORNILLO MADERA #9X2-1/2\" 10UND (+6 líneas)",
+  "fecha": "2026-12-03",
+  "medio_pago": null,
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-03_el_colono_la_jungla_s_a_la_jungla_0000149433.pdf"
+  ],
+  "proveedor": "EL COLONO LA JUNGLA S.A (LA JUNGLA)",
+  "razon_social": "EL COLONO LA JUNGLA S.A",
+  "receptor": "CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "recibido": "2026-12-03",
+  "thread_id": "1a23dea6f3fe96c6",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 47065.94
+ },
+ "50603122600310147633904400002010000149436199999999": {
+  "asunto": "RV: 04400002010000149436",
+  "categoria": "Mantenimiento y reparaciones",
+  "cedula_emisor": "3101476339",
+  "clave": "50603122600310147633904400002010000149436199999999",
+  "consecutivo": "04400002010000149436",
+  "descripcion": "DURETAN SELLADOR P/JUNTAS BLANCO 300ML",
+  "fecha": "2026-12-03",
+  "medio_pago": null,
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-03_el_colono_la_jungla_s_a_la_jungla_0000149436.pdf"
+  ],
+  "proveedor": "EL COLONO LA JUNGLA S.A (LA JUNGLA)",
+  "razon_social": "EL COLONO LA JUNGLA S.A",
+  "receptor": "CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "recibido": "2026-12-03",
+  "thread_id": "1a23def1bbe605d0",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 22724.02
+ },
+ "50603122600310156068000100001010000266757301234567": {
+  "asunto": "RV: Factura Electrónica (00100001010000266757) 50603122600310156068000100001010000266757301234567",
+  "categoria": "Alimentos y bebidas",
+  "cedula_emisor": "3101560680",
+  "clave": "50603122600310156068000100001010000266757301234567",
+  "consecutivo": "00100001010000266757",
+  "descripcion": "PAN LA CIABATA PAN LA CIABATA IBERICO 400 G 400 00 (+10 líneas)",
+  "fecha": "2026-12-03",
+  "medio_pago": "Tarjeta",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-03_bm_de_uvita_s_a_0000266757.pdf"
+  ],
+  "proveedor": "BM DE UVITA S.A.",
+  "razon_social": "BM DE UVITA S.A.",
+  "receptor": "CANAVIDA SRL",
+  "recibido": "2026-12-04",
+  "thread_id": "1a2428da530aa455",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 36681.46501
+ },
+ "50603122600310169035300100100010000059043104243425": {
+  "asunto": "RV: Factura Electronica No 00100100010000059043",
+  "categoria": "Combustible y transporte",
+  "cedula_emisor": "3101690353",
+  "clave": "50603122600310169035300100100010000059043104243425",
+  "consecutivo": "00100100010000059043",
+  "descripcion": "Diesel - 260370",
+  "fecha": "2026-12-03",
+  "medio_pago": "Efectivo",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-03_gs_la_colonia_0000059043.pdf"
+  ],
+  "proveedor": "GS La Colonia",
+  "razon_social": "Estación de servicio GS La Colonia S.A.",
+  "receptor": "canavida",
+  "recibido": "2026-12-03",
+  "thread_id": "1a23df0d7e97bb8c",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 44900.0
+ },
  "50604112600310118196400400001010000029998111619275": {
   "asunto": "RV: Factura Electrónica: 00400001010000029998, Emisor: Ferretería Palmares, S.A",
   "categoria": "Mantenimiento y reparaciones",
@@ -505,6 +725,116 @@
   "tipo": "FacturaElectronica",
   "tipo_cambio": 454.65,
   "total": 965.0
+ },
+ "50604122600010929025900100001010000001127135262283": {
+  "asunto": "RV: Factura No.1127 - CANAVIDA SRL",
+  "categoria": "Imprevistos y otros",
+  "cedula_emisor": "109290259",
+  "clave": "50604122600010929025900100001010000001127135262283",
+  "consecutivo": "00100001010000001127",
+  "descripcion": "165-35",
+  "fecha": "2026-12-04",
+  "medio_pago": "Efectivo",
+  "moneda": "USD",
+  "pdf": [
+   "facturas/2026-12/2026-12-04_av_legal_firm_0000001127.pdf"
+  ],
+  "proveedor": "AV LEGAL FIRM",
+  "razon_social": "Eduardo Abarca Vargas",
+  "receptor": "CANAVIDA SRL",
+  "recibido": "2026-12-04",
+  "thread_id": "1a2419b4f5ae0fe0",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 444.44,
+  "total": 565.0
+ },
+ "50604122600010929025900100001010000001128135262283": {
+  "asunto": "RV: Factura No.1128 - CANAVIDA SRL",
+  "categoria": "Imprevistos y otros",
+  "cedula_emisor": "109290259",
+  "clave": "50604122600010929025900100001010000001128135262283",
+  "consecutivo": "00100001010000001128",
+  "descripcion": "166-35",
+  "fecha": "2026-12-04",
+  "medio_pago": "Efectivo",
+  "moneda": "USD",
+  "pdf": [
+   "facturas/2026-12/2026-12-04_av_legal_firm_0000001128.pdf"
+  ],
+  "proveedor": "AV LEGAL FIRM",
+  "razon_social": "Eduardo Abarca Vargas",
+  "receptor": "CANAVIDA SRL",
+  "recibido": "2026-12-04",
+  "thread_id": "1a241a45546aebc4",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 444.44,
+  "total": 1695.0
+ },
+ "50604122600010929025900100001010000001129135262283": {
+  "asunto": "RV: Factura No.1129 - CANAVIDA SRL",
+  "categoria": "Imprevistos y otros",
+  "cedula_emisor": "109290259",
+  "clave": "50604122600010929025900100001010000001129135262283",
+  "consecutivo": "00100001010000001129",
+  "descripcion": "",
+  "fecha": "2026-12-04",
+  "medio_pago": "Efectivo",
+  "moneda": "USD",
+  "pdf": [
+   "facturas/2026-12/2026-12-04_av_legal_firm_0000001129.pdf"
+  ],
+  "proveedor": "AV LEGAL FIRM",
+  "razon_social": "Eduardo Abarca Vargas",
+  "receptor": "CANAVIDA SRL",
+  "recibido": "2026-12-04",
+  "thread_id": "1a241d256620e2bc",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 444.44,
+  "total": 2872.0
+ },
+ "50604122600010929025900100001030000000075135262283": {
+  "asunto": "RV: Nota No.75 - CANAVIDA SRL",
+  "categoria": "Imprevistos y otros",
+  "cedula_emisor": "109290259",
+  "clave": "50604122600010929025900100001030000000075135262283",
+  "consecutivo": "00100001030000000075",
+  "descripcion": "",
+  "fecha": "2026-12-04",
+  "medio_pago": "Efectivo",
+  "moneda": "USD",
+  "pdf": [
+   "facturas/2026-12/2026-12-04_av_legal_firm_0000000075.pdf"
+  ],
+  "proveedor": "AV LEGAL FIRM",
+  "razon_social": "Eduardo Abarca Vargas",
+  "receptor": "CANAVIDA SRL",
+  "recibido": "2026-12-04",
+  "thread_id": "1a241e45400bbff4",
+  "tipo": "NotaCreditoElectronica",
+  "tipo_cambio": 444.44,
+  "total": -2872.0
+ },
+ "50604122600011104055400100001010000000090116703030": {
+  "asunto": "RV: Factura Electronica No00100001010000000090",
+  "categoria": "Muebleria",
+  "cedula_emisor": "111040554",
+  "clave": "50604122600011104055400100001010000000090116703030",
+  "consecutivo": "00100001010000000090",
+  "descripcion": "Venta de 38 vidrios de diferentes medidas y grosores para muebles",
+  "fecha": "2026-12-04",
+  "medio_pago": "Transferencia / SINPE",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-04_mario_arias_segura_0000000090.pdf"
+  ],
+  "proveedor": "MARIO ARIAS SEGURA",
+  "razon_social": "MARIO ARIAS SEGURA",
+  "receptor": "Canavida SRL",
+  "recibido": "2026-12-04",
+  "thread_id": "1a242d75ca0fecff",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 172316.0
  },
  "50605112600300404509901400001010000002414166757491": {
   "asunto": "RV: Factura electrónica 01400001010000002414",
@@ -2859,6 +3189,50 @@
   "tipo_cambio": 1.0,
   "total": 92108.58
  },
+ "50628112600310118196400400001010000030769191177879": {
+  "asunto": "RV: Factura Electrónica: 00400001010000030769, Emisor: Ferretería Palmares, S.A",
+  "categoria": "Mantenimiento y reparaciones",
+  "cedula_emisor": "3101181964",
+  "clave": "50628112600310118196400400001010000030769191177879",
+  "consecutivo": "00400001010000030769",
+  "descripcion": "TRUPER DISCO SIERRA 7 1/4\" MADERA 40 DIENTES ST-740//18301 (+3 líneas)",
+  "fecha": "2026-11-28",
+  "medio_pago": null,
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-11/2026-11-28_ferreteria_palmares_s_a_0000030769.pdf"
+  ],
+  "proveedor": "Ferretería Palmares, S.A",
+  "razon_social": "Ferretería Palmares, S.A",
+  "receptor": "CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "recibido": "2026-12-02",
+  "thread_id": "1a238625a0b9ead0",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 260910.6999
+ },
+ "50628112600310118196400400001010000030770122664392": {
+  "asunto": "RV: Factura Electrónica: 00400001010000030770, Emisor: Ferretería Palmares, S.A",
+  "categoria": "Mantenimiento y reparaciones",
+  "cedula_emisor": "3101181964",
+  "clave": "50628112600310118196400400001010000030770122664392",
+  "consecutivo": "00400001010000030770",
+  "descripcion": "LAPIZ CARPINTERIA LYRA ROJO",
+  "fecha": "2026-11-28",
+  "medio_pago": "Efectivo",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-11/2026-11-28_ferreteria_palmares_s_a_0000030770.pdf"
+  ],
+  "proveedor": "Ferretería Palmares, S.A",
+  "razon_social": "Ferretería Palmares, S.A",
+  "receptor": "CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "recibido": "2026-12-02",
+  "thread_id": "1a23862bcbfcc722",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 3899.99997
+ },
  "50628112600310156068000100001010000265982101234567": {
   "asunto": "RV: Factura Electrónica (00100001010000265982) 50628112600310156068000100001010000265982101234567",
   "categoria": "Alimentos y bebidas",
@@ -3505,5 +3879,45 @@
   "tipo": "PDF (sin XML)",
   "tipo_cambio": null,
   "total": 78192.691
+ },
+ "hilo-1a238611662bd7b9-0": {
+  "asunto": "RV: Your receipt from Anthropic, PBC #2961-1838-6370",
+  "categoria": "Software y tecnología",
+  "clave": null,
+  "consecutivo": null,
+  "descripcion": "Your receipt from Anthropic, PBC #2961-1838-6370",
+  "fecha": "2026-12-02",
+  "medio_pago": null,
+  "moneda": "USD",
+  "pdf": [
+   "facturas/2026-12/2026-12-02_anthropic_pbc_662bd7b9-0.pdf"
+  ],
+  "proveedor": "Anthropic, PBC",
+  "recibido": "2026-12-02",
+  "revisar": "Monto leído del PDF, verificar",
+  "thread_id": "1a238611662bd7b9",
+  "tipo": "PDF (sin XML)",
+  "tipo_cambio": null,
+  "total": 20.0
+ },
+ "hilo-1a23cb4aa7d97635-0": {
+  "asunto": "RV: Booking.com Invoice 1668206639",
+  "categoria": "Comisiones de plataformas",
+  "clave": null,
+  "consecutivo": null,
+  "descripcion": "Booking.com Invoice 1668206639",
+  "fecha": "2026-11-06",
+  "medio_pago": null,
+  "moneda": "USD",
+  "pdf": [
+   "facturas/2026-11/2026-11-06_booking_com_a7d97635-0.pdf"
+  ],
+  "proveedor": "Booking.com",
+  "recibido": "2026-12-03",
+  "revisar": "Monto leído del PDF, verificar",
+  "thread_id": "1a23cb4aa7d97635",
+  "tipo": "PDF (sin XML)",
+  "tipo_cambio": null,
+  "total": 2164.16
  }
 }
