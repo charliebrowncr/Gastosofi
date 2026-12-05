@@ -836,6 +836,28 @@
   "tipo_cambio": 1.0,
   "total": 172316.0
  },
+ "50604122600310285512200100002010000001735125182518": {
+  "asunto": "RV: Comprobante Electronico N° Nº 1735",
+  "categoria": "Alimentos y bebidas",
+  "cedula_emisor": "3102855122",
+  "clave": "50604122600310285512200100002010000001735125182518",
+  "consecutivo": "00100002010000001735",
+  "descripcion": "Ceviche Pulpo (+5 líneas)",
+  "fecha": "2026-12-04",
+  "medio_pago": "Efectivo",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-04_half_moon_of_uvita_investments_s_r_l_0000001735.pdf"
+  ],
+  "proveedor": "HALF MOON OF UVITA INVESTMENTS S.R.L",
+  "razon_social": "BAR Y RESTAURANTE LA CHOZA DE ALEJO",
+  "receptor": "CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "recibido": "2026-12-05",
+  "thread_id": "1a24387197172cf3",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 18095.0
+ },
  "50605112600300404509901400001010000002414166757491": {
   "asunto": "RV: Factura electrónica 01400001010000002414",
   "categoria": "Alimentos y bebidas",
@@ -901,6 +923,28 @@
   "tipo": "FacturaElectronica",
   "tipo_cambio": 1.0,
   "total": 154420.0
+ },
+ "50605122600310102243500400070012000030093199999999": {
+  "asunto": "RV: FACTURA ELECTRÓNICA:50605122600310102243500400070012000030093199999999",
+  "categoria": "Mantenimiento y reparaciones",
+  "cedula_emisor": "3101022435",
+  "clave": "50605122600310102243500400070012000030093199999999",
+  "consecutivo": "00400070012000030093",
+  "descripcion": "FONDO LIJABLE A.P.R. TRANSPARENTE (+4 líneas)",
+  "fecha": "2026-12-05",
+  "medio_pago": null,
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-05_sur_quimica_s_a_2000030093.pdf"
+  ],
+  "proveedor": "SUR QUIMICA, S.A.",
+  "razon_social": "SUR QUIMICA, S.A.",
+  "receptor": "Canavida Sociedad De Responsabilidad Limitada",
+  "recibido": "2026-12-05",
+  "thread_id": "1a24770bc0994934",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 132359.82
  },
  "50606112600300404509901400001010000002416171716596": {
   "asunto": "RV: Factura electrónica 01400001010000002416",

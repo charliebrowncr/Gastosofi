@@ -36,7 +36,7 @@ VERDE = "1F5C4A"
 # Palabras clave (proveedor + detalle) -> categoría de la hoja "Listas"
 REGLAS = [
     (r"booking\.com|airbnb|expedia|comision", "Comisiones de plataformas"),
-    (r"supermercado|walmart|maxi ?pali|mas x menos|\bpali\b|automercado|megasuper|ekono|perimercado|\bbm de uvita|pequeno mundo|carniceria|panaderia|verduler|fruta|licor|spirits|wine|vino|cerveza|\bpops\b|aliment|burrito|restaurante|\bsoda\b|pizza|\bcafe\b|cocina|zaika", "Alimentos y bebidas"),
+    (r"supermercado|walmart|maxi ?pali|mas x menos|\bpali\b|automercado|megasuper|ekono|perimercado|\bbm de uvita|pequeno mundo|carniceria|panaderia|verduler|fruta|licor|spirits|wine|vino|cerveza|\bpops\b|aliment|burrito|restaurante|\bsoda\b|pizza|\bcafe\b|cocina|zaika|half moon|ceviche", "Alimentos y bebidas"),
     (r"\bice\b|kolbi|factura digital|instituto costarricense de electricidad|\bclaro\b|liberty|telefon|internet|wireless|direccion de agua|acueducto|\basada\b|water|electricidad|coopeguanacaste", "Servicios públicos e internet"),
     (r"ferreter|materiales|construc|madera|coopemadereros|colono|fixsur|\bepa\b|pintura|electrica|plomer|tornill|cemento|acarreo|agregado|bambu|puertas|ventana|loseta|silicon|cerradura|llave chorro|armadura|industrial|lona|tecno soluciones|mano de obra|quimica|primer|diluyente|mantenimiento y reparacion", "Mantenimiento y reparaciones"),
     (r"instituto nacional de seguros|\bins\b|seguro|poliza|mapfre", "Seguros"),
