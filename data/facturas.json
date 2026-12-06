@@ -946,6 +946,72 @@
   "tipo_cambio": 1.0,
   "total": 132359.82
  },
+ "50605122600310110522800100100010000045339126655448": {
+  "asunto": "RV: Factura Electronica No 00100100010000045339",
+  "categoria": "Combustible y transporte",
+  "cedula_emisor": "3101105228",
+  "clave": "50605122600310110522800100100010000045339126655448",
+  "consecutivo": "00100100010000045339",
+  "descripcion": "Super - 258871",
+  "fecha": "2026-12-05",
+  "medio_pago": "Efectivo",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-05_estacion_de_servicio_el_ceibo_0000045339.pdf"
+  ],
+  "proveedor": "Estación de servicio El Ceibo",
+  "razon_social": "Estación De Servicio El Ceibo S.A.",
+  "receptor": "CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+  "recibido": "2026-12-05",
+  "thread_id": "1a2488675f502cdb",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 15902.0
+ },
+ "50605122600310156068000100001010000267056101234567": {
+  "asunto": "RV: Factura Electrónica (00100001010000267056) 50605122600310156068000100001010000267056101234567",
+  "categoria": "Alimentos y bebidas",
+  "cedula_emisor": "3101560680",
+  "clave": "50605122600310156068000100001010000267056101234567",
+  "consecutivo": "00100001010000267056",
+  "descripcion": "MOLDE BAKERS SELECT HORNEAR 26 7X25CM 1 00 unid (+17 líneas)",
+  "fecha": "2026-12-05",
+  "medio_pago": "Efectivo",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-05_bm_de_uvita_s_a_0000267056.pdf"
+  ],
+  "proveedor": "BM DE UVITA S.A.",
+  "razon_social": "BM DE UVITA S.A.",
+  "receptor": "CANAVIDA SRL",
+  "recibido": "2026-12-05",
+  "thread_id": "1a248839427cafbc",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 38836.49999
+ },
+ "50605122600310269547000100001010000022752118071233": {
+  "asunto": "RV: FACTURA ELECTRONICA No. 00100001010000022752 (MAMA TOUCANS/MAMA TOUCANS S.R.L) - Aceptado por el Ministerio de Hacienda.",
+  "categoria": "Alimentos y bebidas",
+  "cedula_emisor": "3102695470",
+  "clave": "50605122600310269547000100001010000022752118071233",
+  "consecutivo": "00100001010000022752",
+  "descripcion": "Burrito mexicano DELI (+2 líneas)",
+  "fecha": "2026-12-05",
+  "medio_pago": "Tarjeta",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-05_mama_toucans_0000022752.pdf"
+  ],
+  "proveedor": "MAMA TOUCANS",
+  "razon_social": "MAMA TOUCANS S.R.L",
+  "receptor": "CANAVIDA SRL",
+  "recibido": "2026-12-06",
+  "thread_id": "1a248f0029a4add5",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 11749.99999
+ },
  "50606112600300404509901400001010000002416171716596": {
   "asunto": "RV: Factura electrónica 01400001010000002416",
   "categoria": "Alimentos y bebidas",
@@ -1099,6 +1165,50 @@
   "tipo": "FacturaElectronica",
   "tipo_cambio": 1.0,
   "total": 14716.0
+ },
+ "50606122600310156068000100001010000267120101234567": {
+  "asunto": "RV: Factura Electrónica (00100001010000267120) 50606122600310156068000100001010000267120101234567",
+  "categoria": "Alimentos y bebidas",
+  "cedula_emisor": "3101560680",
+  "clave": "50606122600310156068000100001010000267120101234567",
+  "consecutivo": "00100001010000267120",
+  "descripcion": "CHORIZO HISPANOTICA FUET ESPA OL 100 00 g (+10 líneas)",
+  "fecha": "2026-12-06",
+  "medio_pago": "Tarjeta",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-06_bm_de_uvita_s_a_0000267120.pdf"
+  ],
+  "proveedor": "BM DE UVITA S.A.",
+  "razon_social": "BM DE UVITA S.A.",
+  "receptor": "CANAVIDA SRL",
+  "recibido": "2026-12-06",
+  "thread_id": "1a24c58581d14547",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 32035.0
+ },
+ "50606122600310169035300100100010000059389101648560": {
+  "asunto": "RV: Factura Electronica No 00100100010000059389",
+  "categoria": "Combustible y transporte",
+  "cedula_emisor": "3101690353",
+  "clave": "50606122600310169035300100100010000059389101648560",
+  "consecutivo": "00100100010000059389",
+  "descripcion": "Diesel - 262118",
+  "fecha": "2026-12-06",
+  "medio_pago": "Efectivo",
+  "moneda": "CRC",
+  "pdf": [
+   "facturas/2026-12/2026-12-06_gs_la_colonia_0000059389.pdf"
+  ],
+  "proveedor": "GS La Colonia",
+  "razon_social": "Estación de servicio GS La Colonia S.A.",
+  "receptor": "canavida",
+  "recibido": "2026-12-06",
+  "thread_id": "1a24d57fcb41addd",
+  "tipo": "FacturaElectronica",
+  "tipo_cambio": 1.0,
+  "total": 37006.0
  },
  "50607102600020423032600100001010000000065116342645": {
   "asunto": "RV: Factura Electronica No00100001010000000065",
