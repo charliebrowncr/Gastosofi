@@ -14,7 +14,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 prev, newj, outx, outp, hoy = sys.argv[1:6]
 TC = 459
 MESES = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre']
-EXCL = ('PreFactura', 'Emitida por Canavida')
+EXCL = ('PreFactura', 'En disputa', 'Emitida por Canavida')
 NEW_FILL = PatternFill('solid', fgColor='FFF2CC')
 
 wb = openpyxl.load_workbook(prev)
@@ -56,7 +56,7 @@ for n in nuevas:
 last = r - 1
 for c in range(1, 13):
     cell = fm.cell(r, c, tot_vals[c-1]); cell._style = tot_style[c-1]
-fm.cell(r, 8).value = f'=SUMIFS(H{first}:H{last},J{first}:J{last},"<>PreFactura",J{first}:J{last},"<>Emitida por Canavida")'
+fm.cell(r, 8).value = (f'=SUMIFS(H{first}:H{last},' + ','.join(f'J{first}:J{last},"<>{e}"' for e in EXCL) + ')')
 fm['A2'] = f'Actualizado: {hoy} · Fuente: Gmail · Tipo de cambio usado para colones: ₡{TC} por $'
 
 # Gastos Diarios
