@@ -1,5 +1,7 @@
 """Agrega facturas nuevas (JSON) al Excel de Canavida y genera el PDF 'Facturas por Mes'.
-Uso: python3 actualizar_facturas.py prev.xlsx nuevas.json out.xlsx out.pdf DD/MM/YYYY
+Uso: python3 actualizar_facturas.py prev.xlsx nuevas.json out.xlsx out.pdf DD/MM/YYYY [pdf_original ...]
+Los PDF originales opcionales se anexan al final del reporte.
+Las filas de tipo PreFactura / En disputa / Emitida por Canavida no se pasan a Gastos Diarios.
 """
 import sys, json, datetime as dt, copy
 import openpyxl
@@ -12,6 +14,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 
 prev, newj, outx, outp, hoy = sys.argv[1:6]
+originales = sys.argv[6:]
 TC = 459
 MESES = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre']
 EXCL = ('PreFactura', 'En disputa', 'Emitida por Canavida')
@@ -49,7 +52,7 @@ for n in nuevas:
     if n['tipo'].startswith('NotaCredito'):
         usd = -abs(usd)
     vals = [dt.datetime.strptime(n['fecha'], '%Y-%m-%d'), n['proveedor'], n['categoria'], n['descripcion'], n['metodo'],
-            n['moneda'], n['monto'], usd, n['consecutivo'], n['tipo'], 'Agregada', n['archivo']]
+            n['moneda'], n['monto'], usd, n['consecutivo'], n['tipo'], 'No' if n['tipo'] in EXCL else 'Agregada', n['archivo']]
     for c, v in enumerate(vals, 1):
         cell = fm.cell(r, c, v); cell._style = copy.copy(style_src[c-1]); cell.fill = NEW_FILL
     r += 1
@@ -63,6 +66,8 @@ fm['A2'] = f'Actualizado: {hoy} · Fuente: Gmail · Tipo de cambio usado para co
 g = max(x for x in range(6, gd.max_row + 1) if gd.cell(x, 1).value is not None)
 gstyle = [copy.copy(gd.cell(g, c)._style) for c in range(1, 9)]
 for n in nuevas:
+    if n['tipo'] in EXCL:
+        continue
     g += 1
     sign = -1 if n['tipo'].startswith('NotaCredito') else 1
     if n['moneda'] == 'CRC':
@@ -124,5 +129,12 @@ for s in secciones:
     st += [('BACKGROUND', (0,i), (-1,i), colors.HexColor('#FFF2CC')) for i in hl]
     t.setStyle(TableStyle(st)); el += [t, Spacer(1, 12)]
 doc.build(el)
+if originales:
+    from pypdf import PdfWriter
+    w = PdfWriter()
+    for f in [outp] + originales:
+        w.append(f)
+    with open(outp, 'wb') as fh:
+        w.write(fh)
 print(json.dumps({s['mes']: [len(s['rows']), round(tot(s['rows']), 2)] for s in secciones}, ensure_ascii=False))
 print('nuevas', len(nuevas))
